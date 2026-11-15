@@ -15,7 +15,7 @@ Faço apps e automações sob medida para pequenos negócios.
       <a href="https://valeacorrida.app">valeacorrida.app</a>
     </td>
     <td align="center" width="50%">
-      <img src="assets/sofia.png" width="96" alt="Sof.IA">
+      <img src="assets/sofia-logo.png" width="96" alt="Sof.IA">
       <h4>Sof.IA <sub>2.0 em breve</sub></h4>
       Assistente de WhatsApp para salões e estúdios: responde, agenda e lembra o cliente.<br>
       <a href="https://gwggroup.com.br">gwggroup.com.br</a>
