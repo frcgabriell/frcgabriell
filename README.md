@@ -12,6 +12,7 @@ Faço apps e automações sob medida para pequenos negócios.
       <a href="https://valeacorrida.app"><img src="assets/vale-a-corrida.png" width="96" alt="Vale a Corrida"></a>
       <h4>Vale a Corrida</h4>
       App para motoristas e entregadores (Uber, 99 e iFood): quando a oferta chega, mostra se vale a pena antes de aceitar.<br>
+      <sub>Kotlin · Jetpack Compose · Google Play Billing · Python · SQLite</sub><br>
       <a href="https://valeacorrida.app">valeacorrida.app</a> · <a href="https://play.google.com/store/apps/details?id=br.com.gwggroup.corrida">Google Play</a>
     </td>
     <td align="center" width="50%">
