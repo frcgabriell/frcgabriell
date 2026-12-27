@@ -11,8 +11,8 @@ Faço apps e automações sob medida para pequenos negócios.
     <td align="center" width="50%">
       <a href="https://valeacorrida.app"><img src="assets/vale-a-corrida.png" width="96" alt="Vale a Corrida"></a>
       <h4>Vale a Corrida</h4>
-      App para motorista de Uber e 99: quando a oferta chega, mostra se a corrida compensa antes de aceitar.<br>
-      <a href="https://valeacorrida.app">valeacorrida.app</a>
+      App para motoristas e entregadores (Uber, 99 e iFood): quando a oferta chega, mostra se vale a pena antes de aceitar.<br>
+      <a href="https://valeacorrida.app">valeacorrida.app</a> · <a href="https://play.google.com/store/apps/details?id=br.com.gwggroup.corrida">Google Play</a>
     </td>
     <td align="center" width="50%">
       <img src="assets/sofia-logo.png" width="96" alt="Sof.IA">
@@ -27,3 +27,5 @@ Faço apps e automações sob medida para pequenos negócios.
 
 - Site: [gwggroup.com.br](https://gwggroup.com.br)
 - Threads: [@frcgabriell](https://www.threads.net/@frcgabriell)
+
+Quer um app ou automação para o seu negócio? Fale comigo pelo site [gwggroup.com.br](https://gwggroup.com.br).
